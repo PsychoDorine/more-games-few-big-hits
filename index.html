@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>More Games, Few Big Hits: How Crowded Steam Got</title>
+<meta name="description" content="Steam opened its store to almost any developer. We looked at 27,075 games to see whether players followed.">
+<link rel="preload" href="fonts/pixelify-sans-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/chakra-petch-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<!-- ============ HUD (appears after the title screen) ============ -->
+<div class="hud" id="hud" aria-label="Reading progress">
+  <a class="hud-title" href="#top">More Games, Few Big Hits</a>
+  <span class="hud-lv" id="hud-lv">START</span>
+  <span class="hud-name" id="hud-name">Intro</span>
+  <div class="xp" aria-hidden="true"><div class="xp-fill" id="xp"></div><span class="xp-label" id="xp-label">0%</span></div>
+  <button class="hud-ach" id="ach-btn" aria-expanded="false" aria-controls="ach-panel">&#9733; <span id="ach-count">0</span>/6</button>
+  <div class="ach-panel px" id="ach-panel" hidden>
+    <h3>Achievements</h3>
+    <ul id="ach-list"></ul>
+  </div>
+</div>
+
+<!-- ============ TITLE SCREEN ============ -->
+<header class="title-screen" id="top">
+  <div class="stars" id="stars" aria-hidden="true"></div>
+  <div class="ts-inner">
+    <p class="insert">A data story &middot; Steam store, 2006 to 2018</p>
+    <h1>More games,<br><span class="hl">few big hits</span></h1>
+    <p class="dek">Steam opened its store to almost any developer, and new releases jumped from a few hundred a year to over 8,000. We looked at 27,075 games to see whether players followed.</p>
+    <p class="byline">By Qianwei (Joyce) Tao, Jiani (Jennie) Zhang and Yinuo (Dorine) Liu &middot; Team Pineapple Pie &middot; SI 649, University of Michigan &middot; December 2026</p>
+    <a class="start" href="#intro">Press start <span class="blink" aria-hidden="true">&#9660;</span></a>
+  </div>
+  <div class="sky-wrap" id="sky-wrap">
+    <div class="skyline" id="skyline" role="img" aria-label="Pixel block chart of Steam releases per year. Each block is 50 games. Columns stay tiny until 2013, then rise quickly to 8,160 games in 2018, most of them tagged Indie."></div>
+    <div class="years" id="sky-years" aria-hidden="true"></div>
+    <p class="sky-key"><span><i class="sw"></i>Indie-tagged</span><span><i class="sw o"></i>Everything else</span><span>1 block = 50 games released that year</span></p>
+  </div>
+</header>
+
+<main>
+  <!-- ============ INTRO ============ -->
+  <section class="intro col-text" id="intro" data-lv="START" data-name="Intro">
+    <p class="lead">Steam released 418 new games in 2013. In 2018 it released 8,160. That is almost twenty times as many, five years later.</p>
+    <p>For a small studio or a solo developer, this sounds like great news. Anyone can sell a game on the biggest PC store in the world. But it raises a simple question for anyone thinking of making one. If almost anyone can get onto the store, does almost anyone also get players? Or does the attention still go to a few hits?</p>
+    <p>This article is for people who play on Steam, and especially for anyone who has thought about making a small game and selling it there. We use the <a href="https://www.kaggle.com/datasets/nikdavis/steam-store-games">Steam Store Games dataset</a> by Nik Davis, which covers 27,075 games on the store in May 2019, with owner estimates from SteamSpy. The short answer is that the store got much bigger, but the players stayed with a small group of games.</p>
+    <div class="stats">
+      <div class="stat px"><span class="k">New games / year</span><b><span class="cnt" data-to="418">418</span> &rarr; <span class="cnt" data-to="8160">8,160</span></b><span class="d">released in 2013 vs 2018</span></div>
+      <div class="stat px"><span class="k">The long tail</span><b><span class="cnt" data-to="69" data-suffix="%">69%</span></b><span class="d">of all games have fewer than 20,000 owners</span></div>
+      <div class="stat px"><span class="k">The top 10%</span><b><span class="cnt" data-to="84" data-suffix="%">84%</span></b><span class="d">of all estimated owners belong to the top 10% of games (82% to 89% across range bounds)</span></div>
+    </div>
+  </section>
+
+  <!-- ============ LEVEL 1 ============ -->
+  <section id="lv1" data-lv="LEVEL 1" data-name="The flood">
+    <div class="col-text">
+      <div class="lv-head">
+        <span class="lv-tag reveal">Level 1</span>
+        <h2>The flood</h2>
+        <p class="lv-q">How many games came out each year, and who made them?</p>
+      </div>
+      <p>Two policy changes opened the doors. In 2012 Valve launched <strong>Steam Greenlight</strong>, where players voted games onto the store instead of Valve picking them by hand. In June 2017 Valve replaced it with <strong>Steam Direct</strong>. Now a developer pays a $100 fee per game, and gets it back once the game earns $1,000. Scroll to see what happened next.</p>
+    </div>
+    <div class="wide">
+      <div class="scrolly">
+        <div class="steps" id="steps1">
+          <div class="step px" data-step="1">
+            <span class="who">Stage 1 of 3</span>
+            <h3>2006 to 2013: a trickle</h3>
+            Before 2014, fewer than 500 games a year came out. In 2013 there were <strong>418</strong>. Greenlight opened in 2012, but growth was slow at first.
+          </div>
+          <div class="step px" data-step="2">
+            <span class="who">Stage 2 of 3</span>
+            <h3>2014 on: the flood</h3>
+            From 2014 the numbers took off, about a year and a half after Greenlight began. By 2018 there were <strong>8,160</strong> new games a year. In fact, <strong>85% of all games</strong> in our data came out between 2014 and 2018. Most were tagged <strong>Indie</strong> (the blue area). About one in five new games was indie in 2009. By 2018 it was 78%.
+          </div>
+          <div class="step px" data-step="3">
+            <span class="who">Stage 3 of 3</span>
+            <h3>Your turn</h3>
+            Use the <strong>genre buttons</strong> above the chart to change the blue area. Try Casual or Strategy. Hover over any year for exact counts. Click a name in the legend to highlight one group.
+          </div>
+        </div>
+        <figure class="screen px" id="fig1">
+          <div class="screen-bar">
+            <span class="tag">Interactive</span>
+            <div class="ctrl-group" id="genre-btns" role="group" aria-label="Split by genre">
+              <span class="ctrl-label">Genre</span>
+            </div>
+          </div>
+          <div class="chart" id="s1"><p class="loading">Loading chart&hellip;</p></div>
+          <figcaption>Games can have several genres, so &ldquo;Tagged with this genre&rdquo; includes every game that lists it. Counts only include games still on the store in May 2019. 2019 is left out because the data stops on May 1, 2019.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ LEVEL 2 ============ -->
+  <section id="lv2" data-lv="LEVEL 2" data-name="The long tail">
+    <div class="col-text">
+      <div class="lv-head">
+        <span class="lv-tag reveal">Level 2</span>
+        <h2>The long tail</h2>
+        <p class="lv-q">More games did not mean more players for each game.</p>
+      </div>
+      <p>SteamSpy does not give exact owner counts. It puts each game in a range, like 0 to 20,000 owners or 1 to 2 million. Of the 27,075 games, <strong>18,596 (69%) sit in the lowest range</strong>. Only about 2% reach a million owners.</p>
+      <p>To see how concentrated ownership is, we ranked every game by its estimated owners and added them up. The <strong>top 1% of games, about 270 titles, hold 48% of all owners</strong>. The top 10% hold 84%. The other 24,368 games share the last 16%.</p>
+    </div>
+    <div class="wide">
+      <figure class="screen px" id="fig2">
+        <div class="screen-bar">
+          <span class="tag">Interactive</span>
+          <span class="ctrl-label">Release year</span>
+          <div class="yr-row" id="year-btns" role="group" aria-label="Release year"></div>
+          <button class="pb gold small" id="play-years" type="button"><span class="ico play"></span>Play 2006&ndash;2018</button>
+        </div>
+        <div class="chart" id="s2"><p class="loading">Loading chart&hellip;</p></div>
+        <figcaption>Owner shares on the right use the middle of each SteamSpy range. Using the low end or the high end instead puts the top 10% share between 82% and 89%, and the top 1% share between 47% and 50%.</figcaption>
+      </figure>
+    </div>
+    <div class="col-text">
+      <p>There is a catch. When the data was collected, a game from 2013 had been on sale for about five and a half years. A game from 2018 had been on sale for less than one. Older games had more time to collect owners, so mixing all years could make the gap look bigger than it is.</p>
+      <p>That is why the chart has release year buttons. Pick a single year, or press play, and the pattern stays. In every year from 2010 to 2018, the <strong>top 10% of that year's games hold 61% to 82% of that year's owners</strong>. In 2017, the year <i>PlayerUnknown's Battlegrounds</i> came out, the top 1% alone hold 55%.</p>
+    </div>
+  </section>
+
+  <!-- ============ LEVEL 3 ============ -->
+  <section id="lv3" data-lv="LEVEL 3" data-name="Fewer reviews, similar ratings">
+    <div class="col-text">
+      <div class="lv-head">
+        <span class="lv-tag reveal">Level 3</span>
+        <h2>Fewer reviews, similar ratings</h2>
+        <p class="lv-q">The new games are not worse. They are just less seen.</p>
+      </div>
+      <p>If the flood were mostly bad games, ratings should drop. They mostly did not. Among games with at least 10 reviews, the average 2013 release was <strong>75% positive</strong>. The average 2018 release was <strong>74%</strong>. Since 2008 the yearly average has stayed between about 69% and 76%.</p>
+      <p>What changed is attention. The median game from 2013 has <strong>919 reviews</strong>. The median game from 2018 has <strong>15</strong>.</p>
+    </div>
+    <div class="wide">
+      <figure class="screen px" id="fig3">
+        <div class="screen-bar">
+          <span class="tag">Interactive</span>
+          <div class="ctrl-group" id="cutoff-btns" role="group" aria-label="Rating cutoff">
+            <span class="ctrl-label">Rating cutoff</span>
+            <button class="pb small" data-v="10" aria-pressed="true" type="button">10+ reviews</button>
+            <button class="pb small" data-v="20" aria-pressed="false" type="button">20+</button>
+            <button class="pb small" data-v="50" aria-pressed="false" type="button">50+</button>
+          </div>
+          <div class="ctrl-group" id="measure-btns" role="group" aria-label="Review count">
+            <span class="ctrl-label">Count</span>
+            <button class="pb small" data-v="Total reviews" aria-pressed="true" type="button">Total reviews</button>
+            <button class="pb small" data-v="Reviews per year on sale" aria-pressed="false" type="button">Per year on sale</button>
+          </div>
+        </div>
+        <div class="chart" id="s3"><p class="loading">Loading chart&hellip;</p></div>
+        <figcaption>&ldquo;Per year on sale&rdquo; divides each game's reviews by the time between its release and May 1, 2019. Hover over either chart to see the same year in both.</figcaption>
+      </figure>
+    </div>
+    <div class="col-text">
+      <p>Part of that drop is the age problem again. So switch the count to <strong>per year on sale</strong>. The gap shrinks but stays large, with a median of 164 reviews a year for 2013 games and 19 for 2018 games.</p>
+      <p>Small numbers can also make ratings jumpy, since a game with three reviews can easily be 100% positive. Raise the cutoff to 20 or 50 reviews. The line moves a little, but its shape stays the same.</p>
+    </div>
+  </section>
+
+  <!-- ============ LEVEL 4 (EXPLORER) ============ -->
+  <section id="lv4" data-lv="BONUS" data-name="Hidden gems">
+    <div class="col-text">
+      <div class="lv-head">
+        <span class="lv-tag bonus reveal">Bonus level</span>
+        <h2>Explore: hidden gems</h2>
+        <p class="lv-q">Can a game with few reviews still be loved?</p>
+      </div>
+      <p>Each dot below is one of the 20,511 games with at least 10 reviews. Dots to the right got more attention. Dots near the top are better liked. The starting box holds games with <strong>10 to 100 reviews and 90% or more positive</strong>. We call them hidden gems. There are <strong>2,348</strong> of them, about one in five games in that review range.</p>
+      <p>The bars on the right show the genres inside your box, and the white tick shows the same genre for all games. Hidden gems lean toward <strong>Indie</strong> (80% vs 71%) and <strong>Casual</strong> (42% vs 34%). They are less often <strong>Strategy</strong> (13% vs 20%) or <strong>Simulation</strong> (12% vs 20%). They are also cheap. 85% cost under &pound;10, and their median price is &pound;3.99.</p>
+    </div>
+    <div class="wide">
+      <figure class="screen px" id="fig4">
+        <div class="screen-bar">
+          <span class="tag">Interactive</span>
+          <label class="search" for="search-in"><input id="search-in" type="search" placeholder="Find a game (try Stardew)" autocomplete="off" aria-label="Find a game"><button type="button" id="search-clear" aria-label="Clear search">&times;</button></label>
+          <div class="ctrl-group" id="price-btns" role="group" aria-label="Price">
+            <span class="ctrl-label">Price</span>
+            <button class="pb small" data-v="10000" aria-pressed="true" type="button">Any</button>
+            <button class="pb small" data-v="0" aria-pressed="false" type="button">Free</button>
+            <button class="pb small" data-v="4.99" aria-pressed="false" type="button">Under &pound;5</button>
+            <button class="pb small" data-v="9.99" aria-pressed="false" type="button">Under &pound;10</button>
+            <button class="pb small" data-v="19.99" aria-pressed="false" type="button">Under &pound;20</button>
+          </div>
+          <button class="pb small" id="reset4" type="button">Reset box</button>
+          <button class="pb gold small" id="roll" type="button">Roll a random gem</button>
+        </div>
+        <div class="loot px" id="loot" aria-live="polite">
+          <canvas class="gem" id="gem-ico" width="11" height="11" aria-hidden="true"></canvas>
+          <div><span class="rar">Hidden gem found</span><span class="nm" id="loot-name"></span><span class="meta" id="loot-meta"></span></div>
+          <button class="pb small" id="loot-again" type="button">Roll again</button>
+        </div>
+        <div class="chart" id="s4"><p class="loading">Loading 20,511 games&hellip;</p></div>
+        <figcaption>Drag a new box anywhere, for example over games with more than 10,000 reviews, and watch the genre mix change. &ldquo;Roll a random gem&rdquo; picks one of the 2,348 hidden gems (within the price filter) and marks it in pink. The curved bands on the left are real. A game with 12 reviews can only be 0%, 8%, 17% and so on positive, so games with few reviews line up on arcs.</figcaption>
+      </figure>
+    </div>
+    <div class="col-text">
+      <p>For contrast, draw a box around the 496 games with 10,000 or more reviews. Two in three are tagged <strong>Action</strong> (67% vs 44% of all games), only 40% are <strong>Indie</strong>, and their median price is &pound;14.99, close to four times the median hidden gem.</p>
+      <p>So a well liked small game is not rare. There are thousands of them. The hard part is being found.</p>
+    </div>
+  </section>
+
+  <!-- ============ TAKEAWAYS ============ -->
+  <section id="tips" data-lv="SAVE POINT" data-name="What it means for devs">
+    <div class="col-text">
+      <div class="lv-head">
+        <span class="lv-tag reveal">Save point</span>
+        <h2>What this means if you are making a game</h2>
+        <p class="lv-q">Getting onto Steam is no longer the hard part. Getting noticed is.</p>
+      </div>
+    </div>
+    <div class="wide">
+      <div class="tips">
+        <div class="tip px"><span class="n">Tip 1 &middot; Levels 1&ndash;2</span><h3>Plan for discovery, not just launch day</h3><p>Most games end with fewer than 20,000 owners, and that count covers all their years on the store.</p></div>
+        <div class="tip px"><span class="n">Tip 2 &middot; Level 3</span><h3>Expect few reviews</h3><p>The typical 2018 game had 15 reviews by May 2019. A few dozen reviews is normal, not a failure.</p></div>
+        <div class="tip px"><span class="n">Tip 3 &middot; Bonus level</span><h3>Being good is not the same as being found</h3><p>Thousands of games are rated 90% or higher and still have fewer than 100 reviews. Making a good game and reaching players are two different problems.</p></div>
+      </div>
+    </div>
+    <div class="col-text">
+      <h2 style="font-size:34px;margin-top:64px">What this data cannot tell us</h2>
+      <ul class="limits">
+        <li><strong>Owners are estimates.</strong> SteamSpy models its ranges from public data. They are not Valve's sales numbers, and the ranges are wide. So we also checked every owner share with the low and high end of each range. The top 10% share stays between 82% and 89%.</li>
+        <li><strong>Owning is not playing.</strong> Giveaways, bundles and free weekends add owners who may never open a game.</li>
+        <li><strong>It is one snapshot.</strong> The data is from May 2019 and only has games still on the store then. Removed games are missing, and we cannot follow a game over time.</li>
+        <li><strong>Reviewers are not a random sample.</strong> Ratings come from people who chose to write a review.</li>
+        <li><strong>Patterns, not causes.</strong> The growth starts around Greenlight and Steam Direct, but our data cannot prove they caused it.</li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<!-- ============ CREDITS ============ -->
+<footer class="credits" id="credits" data-lv="CREDITS" data-name="Credits">
+  <div class="col-text">
+    <p class="thanks">Thanks for playing</p>
+    <h2>Credits</h2>
+    <h4>Made by</h4>
+    <p>Qianwei (Joyce) Tao, Jiani (Jennie) Zhang and Yinuo (Dorine) Liu. Team Pineapple Pie, SI 649 Information Visualization, University of Michigan.</p>
+    <h4>Data</h4>
+    <p>Nik Davis, <a href="https://www.kaggle.com/datasets/nikdavis/steam-store-games">Steam Store Games (Clean Dataset)</a>, Kaggle. It combines the Steam Store and SteamSpy APIs, collected around May 2019, and has 27,075 games and 18 columns. Release years run from 1997 to May 2019. Our yearly charts use 2006 to 2018. Prices are in British pounds.</p>
+    <h4>Methods</h4>
+    <p>A game counts for a genre if the genre appears in its genres list. Owner shares use the middle of each SteamSpy range, with the low and high ends as a check. &ldquo;% positive&rdquo; is positive reviews divided by all reviews, for games above the cutoff. In the explorer, the white tick compares your box with all games under the same price filter. Charts are built in Python with pandas and Altair and shown with Vega-Lite. Code is in the <code>code/</code> folder of this site's repository.</p>
+    <h4>Other sources</h4>
+    <p>Valve, <a href="https://partner.steamgames.com/doc/gettingstarted/appfee">Steam Direct Fee</a>, Steamworks documentation. Alissa McAloon, <a href="https://gamedeveloper.com/game-platforms/valve-shuts-down-greenlight-submissions-dates-steam-direct-launch">Valve shuts down Greenlight submissions, dates Steam Direct launch</a>, Game Developer, June 6, 2017. Nik Davis, <a href="https://nik-davis.github.io/posts/2019/steam-data-exploration">Steam Data Exploration in Python</a>. Fonts: Pixelify Sans, Press Start 2P and Chakra Petch (SIL Open Font License).</p>
+    <a class="pb gold again" href="#top" style="display:inline-block;text-decoration:none">Play again &#9650;</a>
+  </div>
+</footer>
+
+<div class="toasts" id="toasts" aria-live="polite"></div>
+
+<!-- Vega libraries are bundled in lib/ so the demo works even if a CDN is blocked -->
+<script src="lib/vega.min.js"></script>
+<script src="lib/vega-lite.min.js"></script>
+<script src="lib/vega-embed.min.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
