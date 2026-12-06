@@ -47,7 +47,7 @@ def save(chart, name):
 
 def halo_text(chart, **kw):
     """Text with a background-colored outline underneath, so lines behind it don't cut through."""
-    under = chart.mark_text(stroke=SURFACE, strokeWidth=5, strokeJoin="round", **kw)
+    under = chart.mark_text(stroke=SURFACE, strokeWidth=9, strokeJoin="round", **kw)
     over = chart.mark_text(**kw)
     return under, over
 
